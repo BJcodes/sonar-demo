@@ -15,8 +15,8 @@
     <junit.version>5.10.2</junit.version>
 
     <!-- SonarQube Cloud settings: replace with the values from your SonarQube Cloud project -->
-    <sonar.organization>YOUR_ORGANIZATION_KEY</sonar.organization>
-    <sonar.projectKey>YOUR_PROJECT_KEY</sonar.projectKey>
+    <sonar.organization>bjcodes</sonar.organization>
+    <sonar.projectKey>BJcodes_sonar-demo</sonar.projectKey>
     <sonar.host.url>https://sonarcloud.io</sonar.host.url>
 
     <!-- Tells SonarQube where JaCoCo writes the coverage report -->
