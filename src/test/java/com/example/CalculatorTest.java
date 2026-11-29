@@ -11,7 +11,7 @@ class CalculatorTest {
 
     @Test
     void addsTwoNumbers() {
-        assertEquals(5, calculator.add(2, 3));
+        assertEquals(6, calculator.add(2, 3));  //change to 6 inorder to test scenario 4 broken test
     }
 
     @Test
